@@ -1,0 +1,105 @@
+{
+  "navigation": {
+    "jobs": "Jobs",
+    "workers": "Workers",
+    "companies": "Companies",
+    "dashboard": "Dashboard",
+    "profile": "Profile"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Full Name",
+    "role": "I am a",
+    "worker": "Worker",
+    "employer": "Employer",
+    "workerDesc": "Looking for work opportunities",
+    "employerDesc": "Hiring talented workers",
+    "createAccount": "Create Account",
+    "signIn": "Sign In",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?",
+    "welcomeTitle": "Welcome to Aishga",
+    "welcomeSubtitle": "Choose your account type to get started"
+  },
+  "hero": {
+    "title": "Find Your Perfect",
+    "subtitle": "Local Job",
+    "description": "Connect talented workers with local employers. Whether you're hiring or job hunting, Aishga makes it simple and effective."
+  },
+  "search": {
+    "keywords": "Job title or keywords",
+    "location": "Location", 
+    "button": "Search Jobs"
+  },
+  "categories": {
+    "title": "Popular Categories",
+    "subtitle": "Explore opportunities in various fields"
+  },
+  "featured": {
+    "title": "Featured Jobs",
+    "subtitle": "Hand-picked opportunities from top employers",
+    "viewAll": "View All"
+  },
+  "job": {
+    "apply": "Apply Now",
+    "save": "Save Job",
+    "unsave": "Unsave Job",
+    "details": "Job Details",
+    "requirements": "Requirements",
+    "description": "Description",
+    "salary": "Salary",
+    "type": "Job Type",
+    "location": "Location",
+    "postedBy": "Posted by",
+    "applications": "Applications"
+  },
+  "worker": {
+    "hire": "Hire",
+    "contact": "Contact",
+    "skills": "Skills",
+    "rating": "Rating",
+    "location": "Location"
+  },
+  "dashboard": {
+    "myJobs": "My Jobs",
+    "applications": "Applications",
+    "savedJobs": "Saved Jobs",
+    "postJob": "Post New Job",
+    "editProfile": "Edit Profile"
+  },
+  "footer": {
+    "description": "Connecting local talent with opportunities. Building stronger communities through employment.",
+    "forWorkers": "For Workers",
+    "forEmployers": "For Employers", 
+    "company": "Company",
+    "findJobs": "Find Jobs",
+    "browseCompanies": "Browse Companies",
+    "careerAdvice": "Career Advice",
+    "postJobs": "Post Jobs",
+    "findWorkers": "Find Workers",
+    "pricing": "Pricing",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "copyright": "© 2024 Aishga. All rights reserved."
+  },
+  "filters": {
+    "title": "Filter Jobs",
+    "location": "Location",
+    "category": "Category", 
+    "jobType": "Job Type",
+    "salary": "Salary Range",
+    "apply": "Apply Filters",
+    "reset": "Reset",
+    "anyLocation": "Any Location",
+    "anyCategory": "Any Category",
+    "fullTime": "Full-time",
+    "partTime": "Part-time",
+    "freelance": "Freelance"
+  }
+}

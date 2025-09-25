@@ -1,0 +1,105 @@
+{
+  "navigation": {
+    "jobs": "Ish o'rinlari",
+    "workers": "Ishchilar",
+    "companies": "Kompaniyalar",
+    "dashboard": "Boshqaruv paneli",
+    "profile": "Profil"
+  },
+  "auth": {
+    "login": "Kirish",
+    "signup": "Ro'yxatdan o'tish",
+    "logout": "Chiqish",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "confirmPassword": "Parolni tasdiqlang",
+    "name": "To'liq ism",
+    "role": "Men",
+    "worker": "Ishchi",
+    "employer": "Ish beruvchi",
+    "workerDesc": "Ish imkoniyatlarini qidirayapman",
+    "employerDesc": "Iqtidorli ishchilarni ishga olaman",
+    "createAccount": "Hisob yaratish",
+    "signIn": "Kirish",
+    "alreadyHaveAccount": "Hisobingiz bormi?",
+    "dontHaveAccount": "Hisobingiz yo'qmi?",
+    "welcomeTitle": "Aishga'ga xush kelibsiz",
+    "welcomeSubtitle": "Boshlash uchun hisob turingizni tanlang"
+  },
+  "hero": {
+    "title": "O'zingizga mos",
+    "subtitle": "Mahalliy ishni toping",
+    "description": "Iqtidorli ishchilarni mahalliy ish beruvchilar bilan bog'laymiz. Ish qidirayotgan bo'lsangiz yoki ishga olayotgan bo'lsangiz, Aishga buni oson va samarali qiladi."
+  },
+  "search": {
+    "keywords": "Ish nomi yoki kalit so'zlar",
+    "location": "Joylashuv",
+    "button": "Ish qidirish"
+  },
+  "categories": {
+    "title": "Mashhur toifalar",
+    "subtitle": "Turli sohalardagi imkoniyatlarni o'rganing"
+  },
+  "featured": {
+    "title": "Ajratilgan ish o'rinlari",
+    "subtitle": "Eng yaxshi ish beruvchilardan tanlangan imkoniyatlar",
+    "viewAll": "Barchasini ko'rish"
+  },
+  "job": {
+    "apply": "Hoziroq murojaat qiling",
+    "save": "Ishni saqlash",
+    "unsave": "Saqlashni bekor qilish",
+    "details": "Ish tafsilotlari",
+    "requirements": "Talablar",
+    "description": "Tavsif",
+    "salary": "Maosh",
+    "type": "Ish turi",
+    "location": "Joylashuv",
+    "postedBy": "Joylashgan",
+    "applications": "Arizalar"
+  },
+  "worker": {
+    "hire": "Ishga olish",
+    "contact": "Bog'lanish",
+    "skills": "Ko'nikmalar",
+    "rating": "Reyting",
+    "location": "Joylashuv"
+  },
+  "dashboard": {
+    "myJobs": "Mening ish o'rinlarim",
+    "applications": "Arizalar",
+    "savedJobs": "Saqlangan ishlar",
+    "postJob": "Yangi ish e'lon qilish",
+    "editProfile": "Profilni tahrirlash"
+  },
+  "footer": {
+    "description": "Mahalliy iste'dodlarni imkoniyatlar bilan bog'laymiz. Bandlik orqali mustahkam jamiyat quramiz.",
+    "forWorkers": "Ishchilar uchun",
+    "forEmployers": "Ish beruvchilar uchun",
+    "company": "Kompaniya",
+    "findJobs": "Ish topish",
+    "browseCompanies": "Kompaniyalarni ko'rish",
+    "careerAdvice": "Martaba maslahatlari",
+    "postJobs": "Ish joylarini joylashtirish",
+    "findWorkers": "Ishchilarni topish",
+    "pricing": "Narxlar",
+    "aboutUs": "Biz haqimizda",
+    "contact": "Bog'lanish",
+    "privacy": "Maxfiylik",
+    "copyright": "© 2024 Aishga. Barcha huquqlar himoyalangan."
+  },
+  "filters": {
+    "title": "Ishlarni filtrlash",
+    "location": "Joylashuv",
+    "category": "Toifa",
+    "jobType": "Ish turi",
+    "salary": "Maosh diapazoni",
+    "apply": "Filtrlarni qo'llash",
+    "reset": "Qayta tiklash",
+    "anyLocation": "Har qanday joylashuv",
+    "anyCategory": "Har qanday toifa",
+    "fullTime": "To'liq vaqt",
+    "partTime": "Yarim vaqt",
+    "freelance": "Frilanser"
+  }
+}
