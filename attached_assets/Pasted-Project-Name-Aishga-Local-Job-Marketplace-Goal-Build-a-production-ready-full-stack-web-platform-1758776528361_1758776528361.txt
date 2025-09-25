@@ -1,0 +1,149 @@
+Project Name: Aishga – Local Job Marketplace
+
+Goal
+
+Build a production-ready full-stack web platform where employers can post jobs and workers can find/apply for local work. The platform must be modern, professional, scalable, and user-friendly.
+
+Design & UX
+
+Minimalistic yet warm design with soft pastel colors (e.g., beige, soft yellow, light teal, sky blue) and gentle shadows.
+
+Support dark mode / light mode toggle.
+
+Mobile-first responsive design (progressive enhancement for tablets & desktops).
+
+Clear typography (Inter / Manrope / Nunito Sans).
+
+Rounded corners, whitespace, and card-based layouts.
+
+Accessible UI (WCAG 2.1 AA): ARIA roles, semantic HTML, color contrast compliance.
+
+UX improvements:
+
+Global search bar with autocomplete.
+
+Sticky bottom CTA on mobile (“Apply” or “Hire”).
+
+Multi-step onboarding for new users (choose role: Worker/Employer).
+
+Quick job apply (1-click with saved profile).
+
+Internationalization (i18n)
+
+Languages: Uzbek (default), Russian, English.
+
+Language switcher in navbar.
+
+All UI text must use i18n library (e.g., react-i18next).
+
+Frontend
+
+React + TailwindCSS (with dark mode).
+
+React Router v6 for routing.
+
+Axios for API calls.
+
+State management: React Query (for API caching & fetching).
+
+Pages:
+
+Homepage: search jobs/workers, categories, featured listings.
+
+Job Listings: filter by category, location, type (full-time/part-time/freelance), salary range.
+
+Worker Profiles: avatar, name, bio, skills, rating, Hire button.
+
+Auth pages: Login / Signup with role selection.
+
+Dashboard:
+
+Employer: manage jobs posted, see applicants.
+
+Worker: manage applied jobs, edit profile.
+
+Dark/light mode toggle in header.
+
+Language switcher dropdown.
+
+Reusable UI components: Card, Modal, Button, Dropdown, SearchBar.
+
+Backend
+
+Node.js + Express REST API.
+
+PostgreSQL database (with Prisma ORM or Sequelize).
+
+Entities:
+
+Users: id, name, email, password (hashed), role (worker/employer).
+
+Profiles: user_id, bio, skills (array), rating, avatar_url.
+
+Jobs: id, title, description, category, location, salary, type, employer_id.
+
+Applications: job_id, worker_id, status (applied/accepted/rejected).
+
+Features:
+
+Auth (JWT + refresh tokens).
+
+Password hashing (bcrypt).
+
+CRUD for Users, Jobs, Profiles.
+
+Job search & filters.
+
+File uploads for avatars (Cloudinary / S3).
+
+Multi-language job posting (Uzbek, Russian, English).
+
+Role-based access control:
+
+Employers can create/edit jobs.
+
+Workers can apply to jobs.
+
+Extra (Professional Features)
+
+Notifications system (in-app + email).
+
+Saved jobs & favorite workers.
+
+Ratings & reviews for workers.
+
+Admin dashboard (manage users, jobs, reports).
+
+Deployment ready:
+
+Frontend → Vercel.
+
+Backend → Render / Railway.
+
+Database → Supabase / Neon.
+
+Use environment variables for secrets.
+
+Tech Stack Summary
+
+Frontend: React + TailwindCSS, React Router, React Query, react-i18next.
+
+Backend: Node.js, Express, PostgreSQL (Prisma ORM).
+
+Auth: JWT, bcrypt.
+
+Storage: Cloudinary (avatars).
+
+Deployment: Vercel + Render + Supabase.
+
+Linting & Quality: ESLint + Prettier, Husky pre-commit hooks.
+
+Deliverable
+
+Full-stack codebase with separate frontend & backend folders.
+
+Fully functional database integration (Postgres).
+
+All jobs, workers, users, profiles stored & retrievable.
+
+Responsive, accessible, production-grade design with dark/light mode and Uzbek/Russian/English language support.
